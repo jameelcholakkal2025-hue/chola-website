@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CHOLA — Civil Construction & PMC | Kannur, Kerala</title>
+  <title>CHOLA — Civil Construction &amp; PMC | Kannur, Kerala</title>
   <meta name="description"
     content="CHOLA is a leading civil construction and project management consultancy in Kannur, Kerala. We specialize in crafting dream homes and commercial spaces with precision engineering.">
   <!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Sora:wght@300;400;500;600;700&display=swap" rel="stylesheet"> -->
@@ -15,6 +15,32 @@
   <link rel="canonical" href="https://www.cholaconstruction.com/">
   <link rel="icon" type="image/png" href="chola_logo.png">
   <link rel="stylesheet" href="styles.css">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "LocalBusiness",
+      "name": "CHOLA Civil Construction & PMC",
+      "image": "https://www.cholaconstruction.com/chola_logo.png",
+      "url": "https://www.cholaconstruction.com/",
+      "telephone": "+919496431692",
+      "email": "info@cholaconstruction.com",
+      "priceRange": "$$",
+      "description": "Civil construction and project management consultancy in Kannur, Kerala.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Room No 306, Amenity Centre, Kannur University, Thavakkara",
+        "addressLocality": "Kannur",
+        "addressRegion": "Kerala",
+        "addressCountry": "IN"
+      },
+      "areaServed": ["Kannur", "Kerala"],
+      "sameAs": [
+        "https://maps.app.goo.gl/Lc6NSBpw2H9wnEj57?g_st=aw",
+        "https://www.instagram.com/chola_civil_engineering",
+        "https://www.facebook.com/61578630447263/photos/"
+      ]
+    }
+  </script>
 
 </head>
 
@@ -26,6 +52,8 @@
     <ul class="nav-links" id="navLinks">
       <li><a href="#services" data-text="nav.services">Services</a></li>
       <li><a href="#projects" data-text="nav.projects">Projects</a></li>
+      <li><a href="#progress" data-text="nav.progress">Progress</a></li>
+      <li><a href="#reviews" data-text="nav.reviews">Reviews</a></li>
       <li><a href="#process" data-text="nav.process">Process</a></li>
       <li><a href="#about" data-text="nav.about">About</a></li>
       <li><a href="#contact" class="nav-cta" data-text="nav.cta">Get Quote</a></li>
@@ -114,11 +142,11 @@
     <!-- Hero showcase -->
     <div class="hero-showcase">
       <div class="hero-img-card">
-        <img src="images/projects/project1.jpeg" alt="Luxury Home Project in Kannur">
+        <img src="images/optimized/project1-optimized.jpeg" alt="Luxury Home Project in Kannur" fetchpriority="high" decoding="async">
         <div class="hero-img-label" data-text="hero.imgLabel1">Rajesh Residence · Kannur</div>
       </div>
       <div class="hero-img-card">
-        <img src="images/projects/project2.jpeg" alt="Project Raag">
+        <img src="images/optimized/project2-optimized.jpeg" alt="Project Raag" loading="lazy" decoding="async">
         <div class="hero-img-label" data-text="hero.imgLabel2">Project Raag · 6000 sqft</div>
       </div>
     </div>
@@ -157,6 +185,44 @@
     </div>
   </section>
 
+  <!-- ═══ WORK PROGRESS ═══ -->
+  <section class="section progress" id="progress">
+    <div class="section-header reveal">
+      <div class="section-tag"><span class="tag-line"></span> <span data-text="progress.tag">On Site</span> <span
+          class="tag-line"></span></div>
+      <h2 class="section-title" data-text="progress.heading">Work in Progress</h2>
+      <p class="section-subtitle" data-text="progress.subtitle">Real site documentation builds trust before the first
+        consultation.</p>
+    </div>
+    <div class="progress-grid" id="progress-grid">
+      <!-- populated by script.js from CONTENT.progress.items -->
+    </div>
+  </section>
+
+  <!-- ═══ BEFORE / AFTER ═══ -->
+  <section class="section renovation" id="renovation">
+    <div class="section-header reveal">
+      <div class="section-tag"><span class="tag-line"></span> <span data-text="renovation.tag">Renovation</span> <span
+          class="tag-line"></span></div>
+      <h2 class="section-title" data-text="renovation.heading">Before / After Transformation</h2>
+      <p class="section-subtitle" data-text="renovation.subtitle">Drag to reveal the renovation transformation
+        of renovation work quickly.</p>
+    </div>
+    <div class="before-after reveal" id="before-after">
+      <img class="ba-img ba-before" src="images/renovation/after.jpeg" alt="Renovation before phase"
+        loading="lazy" decoding="async">
+      <div class="ba-after-wrap" id="baAfterWrap">
+        <img class="ba-img ba-after" src="images/renovation/before.jpeg" alt="Renovation after phase"
+          loading="lazy" decoding="async">
+      </div>
+      <input class="ba-range" id="baRange" type="range" min="0" max="100" value="50"
+        aria-label="Reveal renovation before and after">
+      <div class="ba-handle" id="baHandle"></div>
+      <div class="ba-label ba-label-before" data-text="renovation.beforeLabel">Before</div>
+      <div class="ba-label ba-label-after" data-text="renovation.afterLabel">After</div>
+    </div>
+  </section>
+
   <!-- ═══ PROCESS ═══ -->
   <section class="section process" id="process">
     <div class="section-header reveal">
@@ -173,7 +239,7 @@
   <section class="section about" id="about">
     <div class="about-layout">
       <div class="about-visual reveal">
-        <img src="images/projects/project2.jpeg" alt="CHOLA Projects">
+        <img src="images/optimized/project2-optimized.jpeg" alt="CHOLA Projects" loading="lazy" decoding="async">
         <div class="about-visual-overlay"></div>
         <div class="av-badge">
           <div class="av-num" data-text="about.badge.num">5+</div>
@@ -226,7 +292,7 @@
             </svg></div>
           <div>
             <div class="c-label" data-text="contact.phone.label">Phone</div>
-            <div class="c-value" data-text="contact.phone.value">+91 XXXXX XXXXX</div>
+            <a class="c-value c-link" href="tel:+919496431692" data-text="contact.phone.value">+91 XXXXX XXXXX</a>
           </div>
         </div>
         <div class="c-detail">
@@ -259,6 +325,56 @@
         </button>
       </div>
     </div>
+    <div class="location-card reveal">
+      <div class="location-info">
+        <div class="location-kicker" data-text="contact.map.label">Visit Our Office</div>
+        <h3 data-text="contact.map.heading">CHOLA, Kannur</h3>
+        <p data-text="contact.map.body">Room No 306, Amenity Centre, Kannur University, Thavakkara, Kannur, Kerala</p>
+        <div class="location-actions">
+          <a class="btn-blue" href="https://maps.app.goo.gl/Lc6NSBpw2H9wnEj57?g_st=aw" target="_blank"
+            rel="noopener noreferrer" data-text="contact.map.directions">Get Directions</a>
+          <a class="btn-ghost location-ghost" href="https://maps.app.goo.gl/Lc6NSBpw2H9wnEj57?g_st=aw" target="_blank"
+            rel="noopener noreferrer" data-text="contact.map.reviews">View on Google</a>
+        </div>
+      </div>
+      <div class="map-embed">
+        <iframe
+          title="CHOLA office location on Google Maps"
+          src="https://www.google.com/maps?q=CHOLA%20Room%20No%20306%20Amenity%20Centre%20Kannur%20University%20Thavakkara%20Kannur%20Kerala&output=embed"
+          loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ REVIEWS ═══ -->
+  <section class="section reviews" id="reviews">
+    <div class="section-header reveal">
+      <div class="section-tag"><span class="tag-line"></span> <span data-text="reviews.tag">Client Trust</span> <span
+          class="tag-line"></span></div>
+      <h2 class="section-title" data-text="reviews.heading">Google Reviews</h2>
+      <p class="section-subtitle" data-text="reviews.subtitle">Read verified client feedback directly on Google Maps.
+      </p>
+    </div>
+    <div class="reviews-panel reveal">
+      <div class="reviews-summary">
+        <div class="reviews-badge">
+          <span data-text="reviews.rating">Google Business Profile</span>
+          <strong data-text="reviews.score">5.0</strong>
+          <div class="stars" aria-hidden="true">★★★★★</div>
+          <small data-text="reviews.count">Verified client reviews</small>
+        </div>
+        <div class="reviews-copy">
+          <p data-text="reviews.body">See the latest rating, photos, and client comments directly on Google Maps.</p>
+          <div class="reviews-actions">
+            <a class="btn-blue" href="https://maps.app.goo.gl/Lc6NSBpw2H9wnEj57?g_st=aw" target="_blank"
+              rel="noopener noreferrer" data-text="reviews.cta">Read Reviews on Google</a>
+            <a class="btn-ghost review-ghost" href="https://maps.app.goo.gl/Lc6NSBpw2H9wnEj57?g_st=aw" target="_blank"
+              rel="noopener noreferrer" data-text="reviews.secondaryCta">Write a Review</a>
+          </div>
+        </div>
+      </div>
+    </div>
   </section>
 
   <!-- ═══ SOCIAL ═══ -->
@@ -287,12 +403,30 @@
           d="M22.54 6.42a2.78 2.78 0 0 0-1.94-2C18.88 4 12 4 12 4s-6.88 0-8.6.46a2.78 2.78 0 0 0-1.94 2A29 29 0 0 0 1 11.75a29 29 0 0 0 .46 5.33A2.78 2.78 0 0 0 3.4 19.1c1.72.46 8.6.46 8.6.46s6.88 0 8.6-.46a2.78 2.78 0 0 0 1.94-2 29 29 0 0 0 .46-5.25 29 29 0 0 0-.46-5.43z" />
         <polygon points="9.75 15.02 15.5 11.75 9.75 8.48 9.75 15.02" fill="#0d1f3c" />
       </svg></a>
-    <a class="soc-link" href="https://wa.me/919496431692?text=Hi" target="_blank" rel="noopener noreferrer"
+    <a class="soc-link" href="https://wa.me/919496431692?text=Hi%20CHOLA%2C%20I%20want%20to%20discuss%20a%20residential%20construction%20project%20in%20Kannur." target="_blank" rel="noopener noreferrer"
       aria-label="WhatsApp">
       <svg viewBox="0 0 24 24" fill="currentColor">
         <path
           d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
       </svg></a>
+  </div>
+
+  <!-- ═══ FLOATING CONTACT ═══ -->
+  <div class="floating-actions" aria-label="Quick contact">
+    <a class="float-btn float-call" href="tel:+919496431692" aria-label="Call CHOLA">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+      </svg>
+    </a>
+    <a class="float-btn float-whatsapp"
+      href="https://wa.me/919496431692?text=Hi%20CHOLA%2C%20I%20want%20to%20discuss%20a%20residential%20construction%20project%20in%20Kannur."
+      target="_blank" rel="noopener noreferrer" aria-label="WhatsApp CHOLA">
+      <svg viewBox="0 0 24 24">
+        <path
+          d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z" />
+      </svg>
+    </a>
   </div>
 
   <!-- ═══ FOOTER ═══ -->

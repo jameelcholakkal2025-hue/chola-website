@@ -54,7 +54,7 @@ document.getElementById('services-grid').innerHTML = CONTENT.services.items.map(
 
 const projectCards = CONTENT.projects.items.map(p => {
   const media = p.img
-    ? `<img src="${p.img}" alt="${p.alt}">`
+    ? `<img src="${p.img}" alt="${p.alt}" loading="lazy" decoding="async">`
     : `<div class="proj-placeholder"><div class="proj-placeholder-bg ${p.placeholder}"></div></div>`;
 
   const meta = [
@@ -86,6 +86,37 @@ projectCards.push(`
 
 document.getElementById('projects-grid').innerHTML = projectCards.join('');
 
+// ── Work progress grid ───────────────────────────────────────────────────────
+
+document.getElementById('progress-grid').innerHTML = CONTENT.progress.items.map(item => `
+  <article class="progress-card reveal">
+    <img src="${item.img}" alt="${item.alt}" loading="lazy" decoding="async">
+    <div class="progress-copy">
+      <span>${item.phase}</span>
+      <h3>${item.title}</h3>
+    </div>
+  </article>`).join('');
+
+// ── Before / after reveal ────────────────────────────────────────────────────
+
+const baRange = document.getElementById('baRange');
+const baAfterWrap = document.getElementById('baAfterWrap');
+const baHandle = document.getElementById('baHandle');
+
+function updateBeforeAfter(value) {
+  const comparison = document.getElementById('before-after');
+  const afterImage = document.querySelector('.ba-after');
+  if (comparison && afterImage) afterImage.style.width = `${comparison.offsetWidth}px`;
+  baAfterWrap.style.width = `${value}%`;
+  baHandle.style.left = `${value}%`;
+}
+
+if (baRange && baAfterWrap && baHandle) {
+  updateBeforeAfter(baRange.value);
+  baRange.addEventListener('input', (event) => updateBeforeAfter(event.target.value));
+  window.addEventListener('resize', () => updateBeforeAfter(baRange.value));
+}
+
 // ── Process steps ─────────────────────────────────────────────────────────────
 
 document.getElementById('process-track').innerHTML = CONTENT.process.steps.map(s => `
@@ -112,7 +143,19 @@ sel.innerHTML = `<option value="" disabled selected>${CONTENT.contact.form.selec
 // ── Contact form submission ───────────────────────────────────────────────────
 
 function handleEnquiry() {
-  alert(CONTENT.contact.form.successMsg);
+  const form = document.querySelector('.contact-form');
+  const fields = form.querySelectorAll('input, select, textarea');
+  const [name, phone, email, service, message] = fields;
+  const lines = [
+    CONTENT.contact.whatsappPreset,
+    name.value ? `Name: ${name.value}` : '',
+    phone.value ? `Phone: ${phone.value}` : '',
+    email.value ? `Email: ${email.value}` : '',
+    service.value ? `Service: ${service.value}` : '',
+    message.value ? `Project details: ${message.value}` : ''
+  ].filter(Boolean);
+  const url = `https://wa.me/${CONTENT.contact.whatsappNumber}?text=${encodeURIComponent(lines.join('\n'))}`;
+  window.open(url, '_blank', 'noopener,noreferrer');
 }
 
 // ── Navbar scroll ─────────────────────────────────────────────────────────────
