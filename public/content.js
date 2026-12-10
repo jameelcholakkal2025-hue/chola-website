@@ -68,7 +68,7 @@ const CONTENT = {
   projects: {
     tag: "Our Portfolio",
     heading: "Featured Projects",
-    subtitle: "A showcase of our finest work across Kannur and Kerala — from luxury residences to modern renovations.",
+    subtitle: "A showcase of our finest work across Kerala — from luxury residences to modern renovations.",
     items: [
       { name: "Project Raag",      tag: "Residential", location: "Kannur", area: "6000 sqft", architect: "Silpi Architects",      img: "images/optimized/project2-optimized.jpeg", alt: "Project Raag" },
       { name: "Rajesh Residence",   tag: "Residential", location: "Kannur", area: "4000 sqft", architect: "Dhi Tact Architects",   img: "images/optimized/project1-optimized.jpeg", alt: "Rajesh Residence" },
@@ -127,7 +127,7 @@ const CONTENT = {
 
   about: {
     tag: "About CHOLA",
-    heading: "Building Dreams Across Kannur & Kerala",
+    heading: "Building Dreams Across Kerala",
     body: [
       "CHOLA is a trusted name in civil construction and project management consultancy based in Kannur, Kerala. We bring together a team of skilled engineers, architects, and designers who share a passion for creating exceptional spaces.",
       "From contemporary residences to complex renovations, every project we undertake reflects our commitment to quality craftsmanship, timely delivery, and client satisfaction."
@@ -140,7 +140,7 @@ const CONTENT = {
       "Site Supervision",
       "Post-Construction Support"
     ],
-    badge: { num: "12+", text: "Years of Trust" }
+    badge: { num: "5+", text: "Years of Trust" }
   },
 
   contact: {
@@ -158,7 +158,7 @@ const CONTENT = {
       reviews: "View on Google"
     },
     phone:  { label: "Phone",  value: "+91 94964 31692" },
-    email:  { label: "Email",  value: "info@cholaconstruction.com" },
+    email:  { label: "Email",  value: "sreekumar@cholacivilengineering.com" },
     whatsappNumber: "919496431692",
     whatsappPreset: "Hi CHOLA, I want to discuss a residential construction project in Kannur.",
     form: {
