@@ -7,6 +7,8 @@ const CONTENT = {
   nav: {
     services: "Services",
     projects: "Projects",
+    progress: "Progress",
+    reviews: "Reviews",
     process: "Process",
     about: "About",
     cta: "Get Quote"
@@ -51,9 +53,9 @@ const CONTENT = {
         icon: '<path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>'
       },
       {
-        title: "3D Visualization",
-        desc: "Photorealistic 3D renders and walkthrough animations that let you experience your project before construction begins. See every detail come alive.",
-        icon: '<rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8M12 17v4"/>'
+        title: "Site Supervision & Quality Control",
+        desc: "Regular site supervision, workmanship checks, material coordination, and progress reporting to keep construction quality consistent from start to finish.",
+        icon: '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>'
       },
       {
         title: "Permits & Approvals",
@@ -66,16 +68,50 @@ const CONTENT = {
   projects: {
     tag: "Our Portfolio",
     heading: "Featured Projects",
-    subtitle: "A showcase of our finest work across Kannur and Kerala — from luxury residences to modern renovations.",
+    subtitle: "A showcase of our finest work across Kerala — from luxury residences to modern renovations.",
     items: [
-      { name: "Project Raag",      tag: "Residential", location: "Kannur", area: "6000 sqft", architect: "Silpi Architects",      img: "images/projects/project2.jpeg", alt: "Project Raag" },
-      { name: "Rajesh Residence",   tag: "Residential", location: "Kannur", area: "4000 sqft", architect: "Dhi Tact Architects",   img: "images/projects/project1.jpeg", alt: "Project Zul_Haj" },
-      { name: "Anoop Residence",   tag: "Residential", location: "Kannur", area: "4000 sqft", architect: "Ar. Deepak", img: "images/projects/anoopresidence.jpeg", placeholder: "pp1" },
-      { name: "Project Zul_Haj",  tag: "Residential", location: "Kannur", area: "2000 sqft", img: "images/projects/zulhaj.jpeg", placeholder: "pp2" },
-      { name: "Renju John Home",   tag: "Renovation",  location: "Kannur", architect: "Dhi Tact Architects", img: "images/projects/renjujohn.jpeg", subTag: "Renovation", placeholder: "pp3" },
-      { name: "Shabeer Home",   tag: "Residential",  location: "Kannur", architect: "Ababi Engineer",img: "images/projects/shabeer.jpeg",  placeholder: "pp3" }
+      { name: "Project Raag",      tag: "Residential", location: "Kannur", area: "6000 sqft", architect: "Silpi Architects",      img: "images/optimized/project2-optimized.jpeg", alt: "Project Raag" },
+      { name: "Rajesh Residence",   tag: "Residential", location: "Kannur", area: "4000 sqft", architect: "Dhi Tact Architects",   img: "images/optimized/project1-optimized.jpeg", alt: "Rajesh Residence" },
+      { name: "Anoop Residence",   tag: "Residential", location: "Kannur", area: "4000 sqft", architect: "Ar. Deepak", img: "images/optimized/anoopresidence-optimized.jpeg", alt: "Anoop Residence" },
+      { name: "Project Zul_Haj",  tag: "Residential", location: "Kannur", area: "2000 sqft", img: "images/projects/zulhaj.jpeg", alt: "Project Zul Haj" },
+      { name: "Renju John Home",   tag: "Renovation",  location: "Kannur", architect: "Dhi Tact Architects", img: "images/projects/renjujohn.jpeg", alt: "Renju John Home", subTag: "Renovation" },
+      { name: "Shabeer Home",   tag: "Residential",  location: "Kannur", architect: "Ababi Engineer",img: "images/optimized/shabeer-optimized.jpeg", alt: "Shabeer Home" }
     ],
     more: { label: "More Projects", sublabel: "Coming Soon" }
+  },
+
+  progress: {
+    tag: "On Site",
+    heading: "Work in Progress",
+    subtitle: "Real site documentation from active and recently completed works across Kannur.",
+    items: [
+      { title: "Site Preparation", phase: "Site Work", img: "images/work/siteprep.jpeg", alt: "Construction site preparation progress" },
+      { title: "Structural Stage", phase: "Structure", img: "images/work/structuralstage.jpeg", alt: "Structural construction progress" },
+      { title: "Plastering", phase: "Plastering", img: "images/work/plastering.jpeg", alt: "Plastering finishing progress" },
+      { title: "Exterior Finishing", phase: "Finishing", img: "images/work/exterior.jpeg", alt: "Plastering finishing progress" },
+      { title: "Super Vision", phase: "Super vision", img: "images/work/supervision.jpeg", alt: "Site vsisiting and supervision" },
+      { title: "Renovation Update", phase: "Completed", img: "images/work/renovation.jpeg", alt: "Renovation work progress update" }
+    ]
+  },
+
+  renovation: {
+    tag: "Renovation",
+    heading: "Before / After Transformation",
+    subtitle: "A compact visual comparison for renovation and restoration outcomes.",
+    beforeLabel: "Before",
+    afterLabel: "After"
+  },
+
+  reviews: {
+    tag: "Client Trust",
+    heading: "Google Reviews",
+    subtitle: "Verified Google feedback helps new clients understand CHOLA's site quality, communication, and delivery standards.",
+    rating: "Google Business Profile",
+    score: "5.0",
+    count: "Verified client reviews",
+    body: "See the latest rating, photos, and client comments directly on Google Maps.",
+    cta: "Read Reviews on Google",
+    secondaryCta: "Write a Review"
   },
 
   process: {
@@ -91,7 +127,7 @@ const CONTENT = {
 
   about: {
     tag: "About CHOLA",
-    heading: "Building Dreams Across Kannur & Kerala",
+    heading: "Building Dreams Across Kerala",
     body: [
       "CHOLA is a trusted name in civil construction and project management consultancy based in Kannur, Kerala. We bring together a team of skilled engineers, architects, and designers who share a passion for creating exceptional spaces.",
       "From contemporary residences to complex renovations, every project we undertake reflects our commitment to quality craftsmanship, timely delivery, and client satisfaction."
@@ -101,10 +137,10 @@ const CONTENT = {
       "On-Time Delivery",
       "Transparent Pricing",
       "Quality Materials",
-      "3D Visualization",
+      "Site Supervision",
       "Post-Construction Support"
     ],
-    badge: { num: "12+", text: "Years of Trust" }
+    badge: { num: "5+", text: "Years of Trust" }
   },
 
   contact: {
@@ -114,8 +150,17 @@ const CONTENT = {
     leftHeading: "Let's Build Together",
     leftBody: "Whether it's a new home, a renovation, or a commercial project — we'd love to hear your vision and make it a reality.",
     office: { label: "Office", value: "CHOLA,	Room No 306, Amenity Centre, Kannur University, Thavakkara, Kannur, Kerala, India" },
+    map: {
+      label: "Visit Our Office",
+      heading: "CHOLA, Kannur",
+      body: "Room No 306, Amenity Centre, Kannur University, Thavakkara, Kannur, Kerala",
+      directions: "Get Directions",
+      reviews: "View on Google"
+    },
     phone:  { label: "Phone",  value: "+91 94964 31692" },
-    email:  { label: "Email",  value: "info@cholaconstruction.com" },
+    email:  { label: "Email",  value: "sreekumar@cholacivilengineering.com" },
+    whatsappNumber: "919496431692",
+    whatsappPreset: "Hi CHOLA, I want to discuss a residential construction project in Kannur.",
     form: {
       namePlaceholder:     "Your Name",
       phonePlaceholder:    "Phone Number",
@@ -126,7 +171,7 @@ const CONTENT = {
         "Civil Construction",
         "Project Management (PMC)",
         "Renovation",
-        "3D Visualization",
+        "Site Supervision & Quality Control",
         "Permits & Approvals"
       ],
       submitBtn:  "Send Enquiry",
